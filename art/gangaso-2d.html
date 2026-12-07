@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv='cache-control' content='no-cache'> 
+	<meta http-equiv='expires' content='0'> 
+	<meta http-equiv='pragma' content='no-cache'>
+    <title>Jorge Salazar</title>
+    <link href="/style/style.css" rel="stylesheet" media="all">
+	<link href="/lightbox/css/lightbox.css" rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="/images/icon.jpg">
+  </head>
+  <body>
+    <div class="background">
+  	<nav>
+        <a href="/index.html" style="margin: auto;">Back</a>
+  	</nav>
+    </div>
+	<br>
+	<button onclick="toggle(this)" value="OFF">Toggle light mode</button>
+		
+	<div class="background" role="clickable image gallery">
+		
+		<div class="row">
+			
+			<!-- > Plant lady walking </!-->
+			<div class="img_div">
+				<a href="images/gun game/flower/walk.gif" data-lightbox="default"><img src="images/gun game/flower/walk.gif" class="gallery" alt="Plant lady walk animation"></img></a>
+			</div>
+			
+			<!-- > Ganga So: Plant lady attacking </!-->
+			<div class="img_div">
+				<a href="images/gun game/flower/attack.gif" data-lightbox="default"><img src="images/gun game/flower/attack.gif" class="gallery" alt="Plant lady attack animation"></img></a>
+			</div>
+			
+			<!-- > Ganga So: Plant lady dying </!-->
+			<div class="img_div">
+				<a href="images/gun game/flower/death.gif" data-lightbox="default"><img src="images/gun game/flower/death.gif" class="gallery" alt="Plant lady death animation"></img></a>
+			</div>
+			
+			<!-- > Empty div </!-->
+			<div class="img_div">
+			</div>
+			
+		</div>
+		
+		<div class="row">
+			
+			<!-- >Ganga So: Fiend enemy walk </!-->
+			<div class="img_div">
+				<a href="images/gun game/fiend/walk.gif" data-lightbox="default"><img src="images/gun game/fiend/walk.gif" class="gallery" alt="Fiend enemy walk anim"></img></a>
+			</div>
+			
+			<!-- >Ganga So: Fiend enemy death </!-->
+			<div class="img_div">
+				<a href="images/gun game/fiend/death.gif" data-lightbox="default"><img src="images/gun game/fiend/death.gif" class="gallery" alt="Fiend enemy death anim"></img></a>
+			</div>
+			
+			<!-- >Ganga So: Normal enemy walk </!-->
+			<div class="img_div">
+				<a href="images/gun game/normal/walk2.gif" data-lightbox="default"><img src="images/gun game/normal/walk2.gif" class="gallery" alt="Normal enemy walk anim"></img></a>
+			</div>
+			
+			<!-- >Ganga So: Normal enemy death </!-->
+			<div class="img_div">
+				<a href="images/gun game/normal/death2.gif" data-lightbox="default"><img src="images/gun game/normal/death2.gif" class="gallery" alt="Normal enemy death anim"></img></a>
+			</div>
+			
+		</div>
+		
+  		<div class="row">
+			<!-- > Ganga So: Ranged Enemy old anim </!-->
+			<div class="img_div">
+					<a href="/images/gun lady.gif" data-lightbox="default"><img src="/images/gun lady.gif" class="gallery" alt="Gun game thumbnail"></img></a>
+			</div>
+			
+			<!-- > Ganga So: Ranged Enemy new design </!-->
+			<div class="img_div">
+					<a href="/images/gun game/img1.png" data-lightbox="default"><img src="/images/gun game/img1.png" class="gallery" alt="Gun game thumbnail"></img></a>
+			</div>
+			
+			<!-- > Ganga So: Normal Enemy </!-->
+			<div class="img_div">
+				<a href="/images/gun game/img2.png" data-lightbox="default"><img src="/images/gun game/img2.png" class="gallery_human" alt="Gun game thumbnail 2"></img></a>
+			</div>
+			
+			<!-- > Ganga So: Plant Enemy </!-->
+			<div class="img_div">
+				<a href="/images/plant lady.png" data-lightbox="default"><img src="/images/plant lady.png" class="gallery_human" alt="Gun game thumbnail 3"></img></a>
+			</div>
+			
+		</div>
+			
+
+			
+		</div>
+	
+	</div>
+
+  	</div>
+    <div class="background">
+	<nav>
+      <a href="/index.html" style="margin: auto;">Back</a>
+	</nav>
+    </div>
+	<script src="lightbox/js/lightbox-plus-jquery.js">
+      lightbox.option({"fitImagesInViewport":true,
+	  "wrapAround":true})
+	</script>
+    <script>
+  	  const root = document.querySelector(':root');
+  	  const setVariables = vars => Object.entries(vars).forEach(v => root.style.setProperty(v[0], v[1]));
+  	  let myVariables;
+  	  function darkmode() {
+  		  let myVariables = {
+  			  "--colort1_new": "#6d77a5",
+  			  "--colorbg": "#979cb4",
+  			  "--colort1": "#383f60",
+  			  "--colort2": "#cacfe2",
+  			  "--colort3": "#1c1f2c",
+  		  };
+  		  setVariables(myVariables);
+  	  } 
+  	  function lightmode() {
+  		  let myVariables = {
+  	  			  "--colort1_new": "#cacfe2",
+  	  			  "--colorbg": "#979cb4",
+  	  			  "--colort1": "#587e9e",
+  	  			  "--colort2": "#1c1f2c",
+  	  			  "--colort3": "#cacfe2",
+  	  		  };
+  	  		  setVariables(myVariables);
+  	  	  } 
+  	  function toggle(b) {
+  		  if (b.value == "OFF") {
+  			lightmode();
+  		    b.value = "ON";
+  		  } else {
+  			darkmode();
+  		    b.value = "OFF";
+  		  }
+  		}
+    </script>
+</body>
+</html>
