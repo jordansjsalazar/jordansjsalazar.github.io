@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv='cache-control' content='no-cache'> 
+	<meta http-equiv='expires' content='0'> 
+	<meta http-equiv='pragma' content='no-cache'>
+    <title>Jorge Salazar</title>
+    <link href="/style/style.css" rel="stylesheet" media="all">
+	<link href="/lightbox/css/lightbox.css" rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="/images/icon.jpg">
+  </head>
+  <body>
+    <div class="background">
+  	<nav>
+        <a href="/index.html" style="margin: auto;">Back</a>
+  	</nav>
+    </div>
+	<br>
+	<button onclick="toggle(this)" value="OFF">Toggle light mode</button>
+		
+	<div class="background" role="clickable image gallery">
+		
+		<div class="row">
+			
+			<!-- > Cernunnos: Book page 2 </!-->
+			<div class="img_div">
+				<a href="/images/cernunnos/book_2.gif" data-lightbox="default"></a><img src="/images/cernunnos/book_2.gif" class="gallery" alt="Cernunnos notebook UI 2"></img></a>
+			</div>
+			
+
+			
+		</div>
+		
+
+		
+		<div class="row">
+			
+			<!-- > Cernunnos: Grab anim </!-->
+			<div class="img_div">
+				<a href="images/cernunnos/grab.gif" data-lightbox="default"><img src="images/cernunnos/grab.gif" class="gallery" alt="Grab animation"></img></a>
+			</div>
+			
+			<!-- > Cernunnos: Book anim </!-->
+			<div class="img_div">
+				<a href="images/cernunnos/open_book.gif" data-lightbox="default"><img src="images/cernunnos/open_book.gif" class="gallery" alt="Book animation"></img></a>
+			</div>
+			
+			<!-- > Cernunnos: Book </!-->
+			<div class="img_div">
+				<a href="/images/cernunnos/book_1.gif" data-lightbox="default"><img src="/images/cernunnos/book_1.gif" class="gallery" alt="Cernunnos notebook UI 1"></img></a>
+			</div>
+			
+			<!-- > Cernunnos: Ending anim </!-->
+			<div class="img_div">
+				<a href="/images/cernunnos/anim.gif" data-lightbox="default""><img src="/images/cernunnos/anim.gif" class="gallery" alt="Cernunnos thumbnail 1"></img></a>
+			</div>
+			
+		</div>
+	
+
+			
+		<div class="row">
+			
+			<!-- > Cernunnos: Title Screen </!-->
+			<div class="img_div">
+				<a href="/images/title_screen.png" data-lightbox="default"><img src="/images/title_screen.png" class="gallery" alt="Cernunnos thumbnail 2"></img></a>
+			</div>
+			
+			<!-- > Cernunnos: Cave </!-->
+			<div class="img_div">
+				<a href="/images/cernunnos/img4.png" data-lightbox="default"><img src="/images/cernunnos/img4.png" class="gallery" alt="Cernunnos thumbnail 3"></img></a>
+			</div>
+			
+			<!-- > Cernunnos: Unused Assets </!-->
+			<div class="img_div">
+				<a href="/images/cernunnos/img5.png" data-lightbox="default"><img src="/images/cernunnos/img5.png" class="gallery" alt="Cernunnos thumbnail 4"></img></a>
+			</div>
+			
+			<!-- > Empty Div </!-->
+			<div class="img_div">
+			</div>
+			
+		</div>
+	
+	</div>
+
+  	</div>
+    <div class="background">
+	<nav>
+      <a href="/index.html" style="margin: auto;">Back</a>
+	</nav>
+    </div>
+	<script src="lightbox/js/lightbox-plus-jquery.js">
+      lightbox.option({"fitImagesInViewport":true,
+	  "wrapAround":true})
+	</script>
+    <script>
+  	  const root = document.querySelector(':root');
+  	  const setVariables = vars => Object.entries(vars).forEach(v => root.style.setProperty(v[0], v[1]));
+  	  let myVariables;
+  	  function darkmode() {
+  		  let myVariables = {
+  			  "--colort1_new": "#6d77a5",
+  			  "--colorbg": "#979cb4",
+  			  "--colort1": "#383f60",
+  			  "--colort2": "#cacfe2",
+  			  "--colort3": "#1c1f2c",
+  		  };
+  		  setVariables(myVariables);
+  	  } 
+  	  function lightmode() {
+  		  let myVariables = {
+  	  			  "--colort1_new": "#cacfe2",
+  	  			  "--colorbg": "#979cb4",
+  	  			  "--colort1": "#587e9e",
+  	  			  "--colort2": "#1c1f2c",
+  	  			  "--colort3": "#cacfe2",
+  	  		  };
+  	  		  setVariables(myVariables);
+  	  	  } 
+  	  function toggle(b) {
+  		  if (b.value == "OFF") {
+  			lightmode();
+  		    b.value = "ON";
+  		  } else {
+  			darkmode();
+  		    b.value = "OFF";
+  		  }
+  		}
+    </script>
+</body>
+</html>
