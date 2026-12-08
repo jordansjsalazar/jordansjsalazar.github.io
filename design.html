@@ -12,29 +12,32 @@
     <link rel="icon" type="image/x-icon" href="/images/icon.jpg">
   </head>
   <body>
-	<br>
-	<button onclick="toggle(this)" value="OFF">Toggle light mode</button>
+	  <div class="fit">
+		  <br>
+		  <button onclick="toggle(this)" value="OFF">Toggle light mode</button>
 		
-	<div class="background" role="links">
+		  <div class="background" role="links">
 		
-		<div class="row">
-			<div class="img_div">
-				<a href="caries.html"><img src="art/images/caries/for_new_icon.png" class="gallery" alt="Caries icon" />Caries</a>
-			</div>
-			<div class="img_div">
-				<a href="slime-herder.html"><img src="design/1.png" class="gallery" alt="Slime Herder icon" />Slime Herder</a>
-			</div>
-			<!-- <div class="img_div">
-				<a href="cernunnos.html"><img src="images/title_screen.png" class="gallery" alt="Link to Cernunnos page"></img></a>
-			</div></ !-->
-		</div>
-  	</div>
+			  <div class="row">
+				  <div class="img_div">
+					  <a href="caries.html"><img src="art/images/caries/for_new_icon.png" class="gallery" alt="Caries icon" />Caries</a>
+				  </div>
+				  <div class="img_div">
+					  <a href="slime-herder.html"><img src="design/1.png" class="gallery" alt="Slime Herder icon" />Slime Herder</a>
+				  </div>
+				  <!-- <div class="img_div">
+					  <a href="cernunnos.html"><img src="images/title_screen.png" class="gallery" alt="Link to Cernunnos page"></img></a>
+					  </div></ !-->
+  			  </div>
 	
-	<div class="background">
-	<nav>
-      <a href="/index.html" style="margin: auto;">Back</a>
-	</nav>
-    </div>
+			  <div class="background">
+				  <nav>
+					  <a href="/index.html" style="margin: auto;">Back</a>
+				  </nav>
+			  </div>
+			
+		</div>
+		
     <script>
   	  const root = document.querySelector(':root');
   	  const setVariables = vars => Object.entries(vars).forEach(v => root.style.setProperty(v[0], v[1]));

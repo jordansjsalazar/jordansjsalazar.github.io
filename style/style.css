@@ -24,6 +24,7 @@ header {
 .fit {
 	width: 50%;
 	background-size: cover;
+	margin: auto;
 }
 
 h1 {
