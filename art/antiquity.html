@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv='cache-control' content='no-cache'> 
+	<meta http-equiv='expires' content='0'> 
+	<meta http-equiv='pragma' content='no-cache'>
+    <title>Jorge Salazar</title>
+    <link href="/style/style.css" rel="stylesheet" media="all">
+	<link href="/lightbox/css/lightbox.css" rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="/images/icon.jpg">
+  </head>
+  <body>
+	<div class="fit">
+    	<div class="background">
+  			<nav>
+        		<a href="/art.html" style="margin: auto;">Back</a>
+  			</nav>
+    	</div>
+		<br>
+		<button onclick="toggle(this)" value="OFF">Toggle light mode</button>
+		
+		<div class="background" role="clickable image gallery">
+		
+			<div class="row">
+			
+				<!-- > Brainwash: Quinn </!-->
+				<div class="img_div">
+					<a href="images/brainwash/quinndefault.png" data-lightbox="default"><img src="images/brainwash/quinndefault.png" style="image-rendering: pixelated;" class="gallery" alt="Brainwash thumbnail 3"></img></a>
+				</div>
+			
+				<!-- > Brainwash: Adri </!-->
+				<div class="img_div">
+					<a href="images/brainwash/adrihappy.png" data-lightbox="default"><img src="images/brainwash/adrihappy.png" style="image-rendering: pixelated;" class="gallery" alt="Brainwash thumbnail 2"></img></a>
+				</div>
+			
+				<!-- > Brainwash: Walking anim </!-->
+				<div class="img_div">
+					<a href="images/brainwash/adri_walkcycle.gif" data-lightbox="default"><img src="images/brainwash/adri_walkcycle.gif" style="image-rendering: pixelated;" class="gallery" alt="Hook Hero thumbnail"></img></a>
+				</div>
+			
+				<!-- > Brainwash: Smoking anim </!-->
+				<div class="img_div">
+					<a href="images/brainwash/allen_gif_v2.gif" data-lightbox="default"><img src="images/brainwash/allen_gif_v2.gif" style="image-rendering: pixelated;" class="gallery" alt="Brainwash thumbnail 1"></img></a>
+				</div>
+			
+				<!-- > Brainwash: Ken </!-->
+				<div class="img_div">
+					<a href="images/brainwash/kendefault.png" data-lightbox="default"><img src="images/brainwash/kendefault.png" style="image-rendering: pixelated;" class="gallery" alt="Brainwash thumbnail 4"></img></a>
+				</div>
+			
+			</div>
+
+  		</div>
+	
+    	<div class="background">
+			<nav>
+      		  <a href="/art.html" style="margin: auto;">Back</a>
+		    </nav>
+    	</div>
+	</div>
+	<script src="/lightbox/js/lightbox-plus-jquery.js">
+      lightbox.option({"fitImagesInViewport":true,
+	  "wrapAround":true})
+	</script>
+    <script>
+  	  const root = document.querySelector(':root');
+  	  const setVariables = vars => Object.entries(vars).forEach(v => root.style.setProperty(v[0], v[1]));
+  	  let myVariables;
+  	  function darkmode() {
+  		  let myVariables = {
+  			  "--colort1_new": "#6d77a5",
+  			  "--colorbg": "#979cb4",
+  			  "--colort1": "#383f60",
+  			  "--colort2": "#cacfe2",
+  			  "--colort3": "#1c1f2c",
+  		  };
+  		  setVariables(myVariables);
+  	  } 
+  	  function lightmode() {
+  		  let myVariables = {
+  	  			  "--colort1_new": "#cacfe2",
+  	  			  "--colorbg": "#979cb4",
+  	  			  "--colort1": "#587e9e",
+  	  			  "--colort2": "#1c1f2c",
+  	  			  "--colort3": "#cacfe2",
+  	  		  };
+  	  		  setVariables(myVariables);
+  	  	  } 
+  	  function toggle(b) {
+  		  if (b.value == "OFF") {
+  			lightmode();
+  		    b.value = "ON";
+  		  } else {
+  			darkmode();
+  		    b.value = "OFF";
+  		  }
+  		}
+    </script>
+</body>
+</html>
