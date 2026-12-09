@@ -102,10 +102,12 @@ text {
 
 .img_div {
   max-width: 300px;
-  max-height: 300px;
   border: 1px solid var(--colort1_new);
   display: inline-block;
   background-color: var(--colort2);
+  aspect-ratio: 1/ 1;
+  min-width: 200px;
+  margin-bottom: 50px;
 }
 
 .div-row {
