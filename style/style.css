@@ -113,6 +113,7 @@ text {
 
 .div-row {
 	display: flex;
+	flex-wrap: wrap;
 }
 
 .inline-row {
