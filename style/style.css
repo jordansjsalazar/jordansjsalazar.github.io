@@ -19,7 +19,7 @@
 
 header {
     background-image: url(/images/banner.jpg);
-    background-position: center;
+    background-position: top right;
     background-repeat: no-repeat;
 	background-size: auto;
 	margin: 50px;
@@ -33,7 +33,10 @@ header {
 
 h1 {
   width: 50%;
-  padding: 100px;
+  padding-left, padding-right: 100px;
+  padding-top: 20px;
+  padding-bottom: 80px;
+  margin-left: -80px;
 }
 
 .bighead {
