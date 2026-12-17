@@ -3,7 +3,9 @@
 
 * {
   box-sizing: border-box;
-  word-break: break-all;
+  /*word-break: break-all;*/
+  text-align: justify;
+  text-justify: inter-word;
 }
 
 :root {
