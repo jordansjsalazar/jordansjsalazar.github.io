@@ -86,7 +86,7 @@ body {
 }
 
 @keyframes img-pan {
-  from {top left;}
+  from {object-position: top left;}
   to {object-position: bottom right;}
 }
 
