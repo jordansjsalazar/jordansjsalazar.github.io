@@ -114,6 +114,8 @@ text {
 .div-row {
 	display: flex;
 	flex-wrap: wrap;
+	margin-top: -50px;
+	margin-bottom: -50px;
 }
 
 .inline-row {
