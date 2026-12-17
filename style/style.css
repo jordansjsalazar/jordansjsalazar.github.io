@@ -143,6 +143,7 @@ object {
   visibility: hidden;
   opacity: 0;
   text-align: center;
+  height: 0px;
 }
 
 .img_div:hover .img_desc {
