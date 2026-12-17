@@ -114,6 +114,7 @@ object {
   min-width: 200px;
   min-height: 200px;
   margin-bottom: 50px;
+  position: relative;
 }
 
 .img_div:hover {
@@ -125,7 +126,6 @@ object {
   aspect-ratio: 1/1;
   min-width: 200px;
   min-height: 200px;
-  margin-bottom: 50px;
 }
 
 .img_desc {
@@ -138,6 +138,7 @@ object {
   color: #fff;
   visibility: hidden;
   opacity: 0;
+  text-align: center;
 
   /* transition effect. not necessary */
   transition: opacity .2s, visibility .2s;
