@@ -106,13 +106,16 @@ body {
 }
 
 @keyframes img-pan {
-  from {object-position: top left;}
-  to {object-position: bottom right;}
+  0% {object-position: top left;}
+  50% {object-position: bottom right;}
+  100% {object-position: top left;}
 }
 
 .img_div:hover .gallery {
   animation-name: img-pan;
   animation-duration: 8s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
 }
 
 object {
