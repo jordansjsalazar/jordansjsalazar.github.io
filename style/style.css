@@ -79,7 +79,7 @@ body {
   height: 100%;
   object-fit: cover;
   object-position: top;
-  transition: object-position 10s;
+  transition: object-position 0s;
 }
 
 object {
@@ -143,6 +143,7 @@ object {
 
 .img_div:hover .gallery {
   object-position: bottom;
+  transition: object-position 8s;
 }
 
 .div-row {
