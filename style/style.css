@@ -95,10 +95,6 @@ object {
     margin-right: auto;
 }
 
-text {
-	align: center;
-}
-
 .left_align {
 	text-align: left;
 }
@@ -132,7 +128,7 @@ text {
   margin-bottom: 50px;
 }
 
-.img__desc {
+.img_desc {
   position: absolute;
   top: 0;
   bottom: 0;
@@ -147,7 +143,7 @@ text {
   transition: opacity .2s, visibility .2s;
 }
 
-.img_div:hover .img__desc {
+.img_div:hover .img_desc {
   visibility: visible;
   opacity: 1;
 }
