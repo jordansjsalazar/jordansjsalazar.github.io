@@ -3,7 +3,6 @@
 
 * {
   box-sizing: border-box;
-  /*word-break: break-all;*/
   text-align: justify;
   text-justify: inter-word;
 }
@@ -97,6 +96,10 @@ object {
 
 text {
 	align: center;
+}
+
+.left_align {
+	text-align: left;
 }
 
 .gal_header {
