@@ -76,6 +76,13 @@ h2 {
 		margin-right: 0px;
 	}
 	
+	.gallery {
+	  animation-name: img-pan;
+	  animation-duration: 8s;
+	  animation-timing-function: linear;
+	  animation-iteration-count: infinite;
+	}
+	
 }
 
 body {
