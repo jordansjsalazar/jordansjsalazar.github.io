@@ -58,6 +58,19 @@ h2 {
 	min-width: 300px;
 }
 
+@media screen and (max-width: 600px) {
+	
+	.fit {
+		width: 100%;
+	}
+	
+	.background {
+	    margin-top, margin-bottom: 50px;
+		margin-left, margin-right: 0px;
+	}
+	
+}
+
 body {
   background-color: var(--colorbg);
   color: var(--colort2);
