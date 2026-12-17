@@ -33,7 +33,7 @@ header {
 
 h1 {
   width: 50%;
-  padding-left, padding-right: 100px;
+  padding-left padding-right: 100px;
   padding-top: 20px;
   padding-bottom: 80px;
   margin-left: -80px;
@@ -60,13 +60,17 @@ h2 {
 
 @media screen and (max-width: 600px) {
 	
+	header {
+		margin: 0px;
+	}
+	
 	.fit {
 		width: 100%;
 	}
 	
 	.background {
-	    margin-top, margin-bottom: 50px;
-		margin-left, margin-right: 0px;
+	    margin-top margin-bottom: 50px;
+		margin-left margin-right: 0px;
 	}
 	
 }
