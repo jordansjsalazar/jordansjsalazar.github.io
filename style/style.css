@@ -78,8 +78,18 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: top left;
+  object-position: top;
   transition: object-position 0s;
+}
+
+@keyframes img-pan {
+  from {top left;}
+  to {object-position: bottom right;}
+}
+
+.img_div:hover .gallery {
+  animation-name: img-pan;
+  animation-duration: 8s;
 }
 
 object {
@@ -138,11 +148,6 @@ object {
 .img_div:hover .img_desc {
   visibility: visible;
   opacity: 1;
-}
-
-.img_div:hover .gallery {
-  object-position: bottom right;
-  transition: object-position 8s;
 }
 
 .div-row {
