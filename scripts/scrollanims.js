@@ -10,7 +10,6 @@ const observer = new IntersectionObserver((entries, observer) => {
     if (entry.isIntersecting) {
       // Element is visible: add animation class
       entry.target.classList.add('animate-in');
-      observer.unobserve(entry.target); // Stop observing after animation
     } else {
     	entry.target.classList.remove('animate-in');
     }
