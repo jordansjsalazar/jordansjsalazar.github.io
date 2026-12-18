@@ -2,7 +2,7 @@
 const observerOptions = {
   root: null, // Use the viewport as the root
   rootMargin: '0px', // No margin around the root
-  threshold: 0.1 // Trigger when 10% of the target is visible
+	threshold: 1 // Trigger when 100% of the target is visible
 };
  
 const observer = new IntersectionObserver((entries, observer) => {
@@ -17,7 +17,7 @@ const observer = new IntersectionObserver((entries, observer) => {
   });
 }, observerOptions);
  
-// Step 2: Observe all elements with class 'animate-on-scroll'
+// Step 2: Observe all elements with class 'gallery'
 document.querySelectorAll('.gallery').forEach(element => {
   observer.observe(element);
 });
