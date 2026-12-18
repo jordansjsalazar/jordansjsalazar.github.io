@@ -59,30 +59,6 @@ h2 {
 	min-width: 300px;
 }
 
-@media screen and (max-width: 600px) {
-	
-	header {
-		margin: 0px;
-	}
-	
-	.fit {
-		width: 100%;
-	}
-	
-	.background {
-	    margin-top: 50px;
-		margin-bottom: 50px;
-		margin-left: 0px;
-		margin-right: 0px;
-	}
-	
-	.img_desc {
-	  visibility: visible;
-	  opacity: 1;
-	}
-	
-}
-
 .animate-in {
   animation-name: img-pan;
   animation-duration: 8s;
@@ -235,4 +211,28 @@ button {
 .small {
   font-size: 10px;
   color: var(--colort1);
+}
+
+@media screen and (max-width: 600px) {
+	
+	header {
+		margin: 0px;
+	}
+	
+	.fit {
+		width: 100%;
+	}
+	
+	.background {
+	    margin-top: 50px;
+		margin-bottom: 50px;
+		margin-left: 0px;
+		margin-right: 0px;
+	}
+	
+	.img_desc {
+	  visibility: visible;
+	  opacity: 1;
+	}
+	
 }
