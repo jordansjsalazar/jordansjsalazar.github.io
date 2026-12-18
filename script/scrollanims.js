@@ -16,6 +16,6 @@ const observer = new IntersectionObserver((entries, observer) => {
 }, observerOptions);
  
 // Step 2: Observe all elements with class 'animate-on-scroll'
-document.querySelectorAll('.img-div').forEach(element => {
+document.querySelectorAll('.gallery').forEach(element => {
   observer.observe(element);
 });
