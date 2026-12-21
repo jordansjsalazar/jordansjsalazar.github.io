@@ -59,6 +59,10 @@ h2 {
 	min-width: 300px;
 }
 
+.background_left {
+	margin-right: 0px;
+}
+
 body {
   background-color: var(--colorbg);
   color: var(--colort2);
@@ -233,6 +237,10 @@ button {
 	  animation-duration: 8s;
 	  animation-timing-function: linear;
 	  animation-iteration-count: infinite;
+	}
+	
+	.background_left {
+		margin-right: 50px;
 	}
 	
 }
