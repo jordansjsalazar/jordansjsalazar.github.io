@@ -48,6 +48,10 @@ h2 {
   font-size: 30px;
 }
 
+li {
+	text-align: left;
+}
+
 .background {
 	background-color: var(--colort3);
     border: 5px solid var(--colort1);
