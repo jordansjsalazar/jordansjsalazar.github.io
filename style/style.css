@@ -64,6 +64,14 @@ li {
 	flex: 1 0 300px;
 }
 
+.flex {
+    margin: 50px;
+    display: flex;
+    flex-direction: column;
+	flex-grow: 1;
+	min-width: 300px;
+}
+
 body {
   background-color: var(--colorbg);
   color: var(--colort2);
