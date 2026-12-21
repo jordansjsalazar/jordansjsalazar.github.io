@@ -205,6 +205,14 @@ button {
   color: var(--colort1);
 }
 
+@media screen and (max-width: 1000px) {
+	
+	.div-row {
+		flex-wrap: wrap;
+	}
+	
+}
+
 @media screen and (max-width: 600px) {
 	
 	header {
