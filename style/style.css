@@ -151,6 +151,8 @@ object {
 	display: flex;
 	margin-top: -50px;
 	margin-bottom: -50px;
+	flex-wrap: wrap;
+	flex: 1 0 100px;
 }
 
 .inline-row {
@@ -203,14 +205,6 @@ button {
 .small {
   font-size: 10px;
   color: var(--colort1);
-}
-
-@media screen and (max-width: 1000px) {
-	
-	.div-row {
-		flex-wrap: wrap;
-	}
-	
 }
 
 @media screen and (max-width: 600px) {
