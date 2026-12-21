@@ -69,7 +69,8 @@ li {
     display: flex;
     flex-direction: column;
 	flex-grow: 1;
-	min-width: 300px;
+	min-width: 200px;
+	flex: 200px;
 }
 
 body {
