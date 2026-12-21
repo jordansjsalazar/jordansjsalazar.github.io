@@ -13,6 +13,7 @@ const observer = new IntersectionObserver((entries, observer) => {
 	  event.target.querySelector('p').classList.add('visible')
     } else {
     	entry.target.classList.remove('animate-in');
+		event.target.querySelector('p').classList.remove('visible')
     }
   });
 }, observerOptions);
