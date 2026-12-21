@@ -57,6 +57,7 @@ h2 {
     flex-direction: column;
 	flex-grow: 1;
 	min-width: 300px;
+	flex: 1 0 300px;
 }
 
 body {
@@ -152,7 +153,6 @@ object {
 	margin-top: -50px;
 	margin-bottom: -50px;
 	flex-wrap: wrap;
-	flex: 1 0 100px;
 }
 
 .inline-row {
