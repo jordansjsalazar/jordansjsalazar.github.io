@@ -9,7 +9,7 @@ const observer = new IntersectionObserver((entries, observer) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
       // Element is visible: add animation class
-      entry.target.classList.add('animate-in');
+      entry.target.querySelector('img').classList.add('animate-in');
 	  event.target.querySelector('p').classList.add('visible');
     } else {
     	entry.target.classList.remove('animate-in');
@@ -19,6 +19,6 @@ const observer = new IntersectionObserver((entries, observer) => {
 }, observerOptions);
  
 // Step 2: Observe all elements with class 'gallery'
-document.querySelectorAll('.gallery').forEach(element => {
+document.querySelectorAll('.img_div').forEach(element => {
   observer.observe(element);
 });
