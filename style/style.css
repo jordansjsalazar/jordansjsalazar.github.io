@@ -224,8 +224,11 @@ button {
 	}
 	
 	.img_desc {
-	  visibility: visible;
-	  opacity: 1;
+	  visibility: hidden;
+	}
+	
+	.visible {
+		visibility: visible;
 	}
 	
 	.animate-in {
