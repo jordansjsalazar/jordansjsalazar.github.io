@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv='cache-control' content='no-cache'> 
+	<meta http-equiv='expires' content='0'> 
+	<meta http-equiv='pragma' content='no-cache'>
+    <title>Jorge Salazar</title>
+    <link href="/style/style.css" rel="stylesheet" media="all">
+	<link href="/lightbox/css/lightbox.css" rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="/images/icon.jpg">
+  </head>
+  <body>
+	<div class="fit">
+		
+		<!-- button onclick="toggle(this)" value="OFF">Toggle light mode</button></!-->
+    	<div class="background">
+			<nav>
+      			<a href="/index.html" style="margin: auto;">Back</a>
+			</nav>
+    	</div>
+		
+		<div class="background" role="about">
+		
+			<div class="div-row">
+				
+				<div class="flex">
+					<h2>Dating Sim</h2>
+					<iframe frameborder="0" src="https://itch.io/embed/4050850?border_width=5&amp;bg_color=86625e&amp;fg_color=fbf8f9&amp;link_color=f26657&amp;border_color=2d221e" width="216" height="175"><a href="https://ululation.itch.io/proto">Proto by Ululation</a></iframe>
+					<ul>
+						<li>Platform: PC</li>
+						<li>Engine: Godot 4.5</li>
+						<li>Development Period: 4 weeks</li>
+						<li>Team Size: 1</li>
+					</ul>
+				</div>
+			
+				<div class="flex">
+					<p>This is a <b>dating sim prototype</b> which was made in <b>4 weeks</b>.
+				</div>
+				
+			</div>
+		
+		</div>
+		
+		<div class="div-row">
+		
+			<div class="background" role="tools">
+				<h2>Tools Used</h2>
+				<ul>
+					<li>Miro</li>
+					<li>Godot 4.5</li>
+				</ul>
+			</div>
+			
+			<div class="background" role="tools">
+				<h2>Skills Developed</h2>
+				<ul>
+					<li>Nonlinear Experience Design</li>
+				</ul>
+			</div>
+		
+		</div>
+		
+		<div class="background" role="learning">
+			<h2>What I Learned</h2>
+			<p></p>
+		</div>
+	
+    	<div class="background">
+			<nav>
+      			<a href="/index.html" style="margin: auto;">Back</a>
+			</nav>
+    	</div>
+		
+	</div>
+	
+    <script>
+  	  const root = document.querySelector(':root');
+  	  const setVariables = vars => Object.entries(vars).forEach(v => root.style.setProperty(v[0], v[1]));
+  	  let myVariables;
+  	  function darkmode() {
+  		  let myVariables = {
+  			  "--colort1_new": "#6d77a5",
+  			  "--colorbg": "#979cb4",
+  			  "--colort1": "#383f60",
+  			  "--colort2": "#cacfe2",
+  			  "--colort3": "#1c1f2c",
+  		  };
+  		  setVariables(myVariables);
+  	  } 
+  	  function lightmode() {
+  		  let myVariables = {
+  	  			  "--colort1_new": "#cacfe2",
+  	  			  "--colorbg": "#979cb4",
+  	  			  "--colort1": "#587e9e",
+  	  			  "--colort2": "#1c1f2c",
+  	  			  "--colort3": "#cacfe2",
+  	  		  };
+  	  		  setVariables(myVariables);
+  	  	  } 
+  	  function toggle(b) {
+  		  if (b.value == "OFF") {
+  			lightmode();
+  		    b.value = "ON";
+  		  } else {
+  			darkmode();
+  		    b.value = "OFF";
+  		  }
+  		}
+    </script>
+</body>
+</html>
