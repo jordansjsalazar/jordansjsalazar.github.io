@@ -64,6 +64,13 @@ li {
 	flex: 1 0 300px;
 }
 
+.less-padding {
+	padding-left: 0px;
+	padding-right: 0px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+}
+
 .flex {
     margin: 50px;
     display: flex;
