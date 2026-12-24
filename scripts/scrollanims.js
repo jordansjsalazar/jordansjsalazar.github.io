@@ -10,10 +10,10 @@ const observer = new IntersectionObserver((entries, observer) => {
     if (entry.isIntersecting) {
       // Element is visible: add animation class
       entry.target.querySelector('img').classList.add('animate-in');
-	  event.target.querySelector('p').classList.add('visible');
+	  entry.target.querySelector('p').classList.add('visible');
     } else {
     	entry.target.querySelector('img').classList.remove('animate-in');
-		event.target.querySelector('p').classList.remove('visible');
+		entry.target.querySelector('p').classList.remove('visible');
     }
   });
 }, observerOptions);
