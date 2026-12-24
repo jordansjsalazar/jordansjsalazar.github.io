@@ -18,7 +18,7 @@ const observer = new IntersectionObserver((entries, observer) => {
   });
 }, observerOptions);
  
-// Step 2: Observe all elements with class 'gallery'
+// Step 2: Observe all elements with class 'img_div'
 document.querySelectorAll('.img_div').forEach(element => {
   observer.observe(element);
 });
