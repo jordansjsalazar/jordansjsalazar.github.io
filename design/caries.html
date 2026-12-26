@@ -73,9 +73,17 @@
 	
 		<div class="background" role="docs">
 			<h2>Walkthrough + Design docs</h2>
-			<img src="wt_1.jpg" alt="Old project map" style="margin-bottom:20px">
-			<img src="wt_2.jpg" alt="Old project map" style="margin-bottom:20px">
-			<img src="wt_3.jpg" alt="Old project map" style="margin-bottom:20px">
+			<div class="row">
+				<div class="img_div">
+					<a href="wt_1.jpg" data-lightbox="default"><img src="wt_1.jpg" alt="Old project map">
+				</div>
+				<div class="img_div">
+					<a href="wt_2.jpg" data-lightbox="default"><img src="wt_1.jpg" alt="Old project map">
+				</div>
+				<div class="img_div">
+					<a href="wt_3.jpg" data-lightbox="default"><img src="wt_1.jpg" alt="Old project map" style="margin-bottom:20px">
+				</div>
+			</row>
 			<p>Also available as a <a href="caries_walkthrough.pdf" target="_blank">PDF.</a></p>
 			<p>A first draft for the redesign of the project.</p>
 			<img src="old doc.png" alt="Old project map">
@@ -129,6 +137,10 @@
 		
 	</div>
 	
+	<script src="/lightbox/js/lightbox-plus-jquery.js">
+      lightbox.option({"fitImagesInViewport":true,
+	  "wrapAround":true})
+	</script>
     <script>
   	  const root = document.querySelector(':root');
   	  const setVariables = vars => Object.entries(vars).forEach(v => root.style.setProperty(v[0], v[1]));
